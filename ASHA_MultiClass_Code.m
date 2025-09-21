@@ -147,8 +147,10 @@ r_target = 0.02; beta = 0.25; pmin = 0.05; pmax = 1.0;
 slots = 54;
 frac_tonly = 0.4; frac_sonly = 0.2; frac_dual = 0.4;
 sched_tonly = 0.8; sched_sonly = 0.8; sched_dual = 0.6;
-mcs_thresholds = [0, 2, 6, 12, Inf];
-mcs_efficiency = [0.6, 1.0, 1.5, 2.0];
+
+% Using your BLER=0.1 reads from the figure:
+mcs_thresholds = [-3.5, -2.5, -1.8, -1.2, Inf];   % SNR thresholds in dB
+mcs_efficiency = [0.40, 0.80, 0.60, 1.00];        % Relative throughput per slot
 
 collision_cross_mc = zeros(length(N_devices), nClass);
 rng(1);
