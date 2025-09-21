@@ -178,8 +178,9 @@ sched_tonly = 0.8;    % T-only persistently scheduled
 sched_sonly = 0.8;    % S-only persistently scheduled
 sched_dual  = 0.6;    % Dual persistently scheduled
 
-mcs_thresholds = [0, 2, 6, 12, Inf]; % SNR thresholds in dB
-mcs_efficiency = [0.6, 1.0, 1.5, 2.0]; % Relative throughput per slot
+% Using your BLER=0.1 reads from the figure:
+mcs_thresholds = [-3.5, -2.5, -1.8, -1.2, Inf];   % SNR thresholds in dB
+mcs_efficiency = [0.40, 0.80, 0.60, 1.00];        % Relative throughput per slot
 
 collision_cross_mc = zeros(size(N_devices));
 rng(1);
